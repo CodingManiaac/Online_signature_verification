@@ -1,0 +1,59 @@
+# Node / Next.js dependencies
+node_modules/
+.pnp
+.pnp.*
+.pnpm/
+.yarn/
+
+# Next.js / Vercel build outputs
+.next/
+out/
+build/
+dist/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python / FastAPI / PyTorch
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ML Datasets (1,600+ raw TXT files & generated caches; keep trained checkpoints!)
+ml/data/raw/
+ml/data/processed/
+ml/data/external/
+!ml/checkpoints/*.pt
+
+# Environment & secret files (allow .env.example template)
+.env
+.env.*
+!.env.example
+
+# Debug & runtime logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

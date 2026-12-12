@@ -1,0 +1,39 @@
+[
+  {
+    "signatureId": "sig_demo_1001",
+    "userId": "user_demo_temp",
+    "deviceType": "mouse",
+    "strokes": [
+      {
+        "strokeId": 0,
+        "startTime": 0,
+        "endTime": 350,
+        "points": [
+          {"x": 120.5, "y": 80.2, "timestamp": 0, "strokeId": 0},
+          {"x": 145.0, "y": 95.1, "timestamp": 80, "strokeId": 0},
+          {"x": 180.2, "y": 120.4, "timestamp": 180, "strokeId": 0},
+          {"x": 210.8, "y": 150.0, "timestamp": 270, "strokeId": 0},
+          {"x": 240.0, "y": 185.3, "timestamp": 350, "strokeId": 0}
+        ]
+      },
+      {
+        "strokeId": 1,
+        "startTime": 450,
+        "endTime": 700,
+        "points": [
+          {"x": 100.0, "y": 200.0, "timestamp": 450, "strokeId": 1},
+          {"x": 150.0, "y": 190.5, "timestamp": 550, "strokeId": 1},
+          {"x": 220.0, "y": 180.0, "timestamp": 700, "strokeId": 1}
+        ]
+      }
+    ],
+    "totalPoints": 8,
+    "durationMs": 700,
+    "createdTimestamp": 1726665000000,
+    "metadata": {
+      "canvasWidth": 640,
+      "canvasHeight": 260,
+      "userAgent": "Mozilla/5.0 Demo Browser"
+    }
+  }
+]

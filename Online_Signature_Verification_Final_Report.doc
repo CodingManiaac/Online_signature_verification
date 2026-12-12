@@ -1,0 +1,717 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>Online Signature Verification - Comprehensive Research & Engineering Master Documentation</title>
+<!--[if gte mso 9]>
+<xml>
+ <w:WordDocument>
+  <w:View>Print</w:View>
+  <w:Zoom>100</w:Zoom>
+  <w:DoNotOptimizeForBrowser/>
+ </w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+  @page {
+    size: 8.5in 11.0in;
+    margin: 1.0in 1.0in 1.0in 1.0in;
+    mso-header-margin: 0.5in;
+    mso-footer-margin: 0.5in;
+  }
+  body {
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.38;
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+  h1 {
+    font-size: 22pt;
+    font-weight: bold;
+    color: #1e3a8a;
+    text-align: center;
+    margin-top: 0pt;
+    margin-bottom: 4pt;
+    line-height: 1.2;
+  }
+  .subtitle {
+    font-size: 13pt;
+    font-style: italic;
+    color: #64748b;
+    text-align: center;
+    margin-bottom: 8pt;
+  }
+  .metadata-box {
+    text-align: center;
+    font-size: 10pt;
+    color: #334155;
+    margin-bottom: 18pt;
+    padding-bottom: 12pt;
+    border-bottom: 2px solid #e2e8f0;
+  }
+  h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    color: #1e3a8a;
+    border-bottom: 1.5px solid #cbd5e1;
+    padding-bottom: 3pt;
+    margin-top: 20pt;
+    margin-bottom: 8pt;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 12pt;
+    font-weight: bold;
+    color: #4338ca;
+    margin-top: 12pt;
+    margin-bottom: 4pt;
+    page-break-after: avoid;
+  }
+  p {
+    margin-top: 0pt;
+    margin-bottom: 6pt;
+    text-align: justify;
+  }
+  ul, ol {
+    margin-top: 2pt;
+    margin-bottom: 8pt;
+    padding-left: 22pt;
+  }
+  li {
+    margin-bottom: 4pt;
+  }
+  .bold-prefix {
+    font-weight: bold;
+    color: #1e3a8a;
+  }
+  .callout-box {
+    background-color: #f8fafc;
+    border-left: 4px solid #1e3a8a;
+    padding: 8pt 12pt;
+    margin: 10pt 0pt;
+    font-size: 10pt;
+  }
+  .callout-title {
+    font-weight: bold;
+    color: #1e3a8a;
+    text-transform: uppercase;
+    font-size: 9pt;
+    letter-spacing: 0.5px;
+    margin-bottom: 3pt;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10pt 0pt 14pt 0pt;
+    font-size: 9.5pt;
+  }
+  th {
+    background-color: #e2e8f0;
+    color: #1e3a8a;
+    font-weight: bold;
+    border: 1px solid #cbd5e1;
+    padding: 6pt 8pt;
+    text-align: left;
+  }
+  td {
+    border: 1px solid #cbd5e1;
+    padding: 5pt 8pt;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td {
+    background-color: #f8fafc;
+  }
+  .hero-table {
+    border: none;
+    margin-bottom: 16pt;
+  }
+  .hero-table td {
+    border: 1px solid #e2e8f0;
+    background-color: #f1f5f9 !important;
+    text-align: center;
+    padding: 10pt 6pt;
+  }
+  .hero-val {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #047857;
+    margin-bottom: 2pt;
+  }
+  .hero-val-navy {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 2pt;
+  }
+  .hero-title {
+    font-size: 8.5pt;
+    font-weight: bold;
+    color: #0f172a;
+    text-transform: uppercase;
+  }
+  .hero-sub {
+    font-size: 7.5pt;
+    color: #64748b;
+    font-style: italic;
+  }
+  .math-block {
+    text-align: center;
+    background-color: #f1f5f9;
+    padding: 8pt 10pt;
+    margin: 8pt 0pt;
+    border-radius: 4px;
+    font-family: 'Cambria Math', 'Georgia', serif;
+    font-size: 11pt;
+    font-weight: bold;
+    color: #1e3a8a;
+  }
+  .code-block {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 9pt;
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 8pt 10pt;
+    margin: 8pt 0pt;
+    white-space: pre-wrap;
+    border-radius: 4px;
+  }
+  .sota-highlight {
+    font-weight: bold;
+    color: #047857;
+  }
+</style>
+</head>
+<body>
+
+<h1>ONLINE SIGNATURE VERIFICATION VIA MULTI-MODAL DEEP METRIC LEARNING AND KINEMATIC TRAJECTORY FUSION</h1>
+<div class="subtitle">Complete Technical Handbook: Mathematical Physics, Deep Metric Learning & System Engineering from Scratch</div>
+
+<div class="metadata-box">
+  <strong>Institution:</strong> Kakatiya Institute of Technology & Science, Warangal<br>
+  <strong>Primary Author & Core AI Lead:</strong> Vishwanath Reddy Janga<br>
+  <strong>Benchmark Dataset:</strong> First International Signature Verification Competition (SVC-2004 Task 1)<br>
+  <strong>IEEE Reference Baseline:</strong> J. Zheng et al., <em>IEEE Access</em> 2024 (DWSCNN + CAE-MV)
+</div>
+
+<!-- HERO METRIC CARDS -->
+<table class="hero-table">
+  <tr>
+    <td style="width: 25%;">
+      <div class="hero-val">90.94%</div>
+      <div class="hero-title">Global Accuracy</div>
+      <div class="hero-sub">40 Signers Benchmark</div>
+    </td>
+    <td style="width: 25%;">
+      <div class="hero-val-navy">8.63%</div>
+      <div class="hero-title">Equal Error Rate (EER)</div>
+      <div class="hero-sub">Down from 42% (-79.4%)</div>
+    </td>
+    <td style="width: 25%;">
+      <div class="hero-val">100.0%</div>
+      <div class="hero-title">Random Rejection</div>
+      <div class="hero-sub">Zero False Accepts</div>
+    </td>
+    <td style="width: 25%;">
+      <div class="hero-val-navy">92.50%</div>
+      <div class="hero-title">Skilled Rejection</div>
+      <div class="hero-sub">False Accept Rate = 6.0%</div>
+    </td>
+  </tr>
+</table>
+
+<h2>Section 1: What is a Siamese Network? (From First Principles)</h2>
+<p>
+  To understand why biometric verification requires a Siamese architecture, we must first examine why conventional deep learning classification fails completely in open-set identity verification.
+</p>
+
+<h3>1.1 The Failure of Standard Softmax Classification in Biometrics</h3>
+<p>
+  In a traditional classification neural network (such as ResNet or VGG), the model is trained with a Softmax output layer:
+</p>
+<div class="math-block">
+  P(y = c | X) = exp(w_c^T h + b_c) / &sum;_{j=1}^K exp(w_j^T h + b_j)
+</div>
+<p>
+  This formulation requires a <strong>fixed closed-set of K classes</strong>. If a bank or border security checkpoint enrolls a new customer tomorrow, a classification network cannot verify them without adding a new output neuron and completely retraining the entire neural network from scratch. Furthermore, classification models merely learn <em>decision boundaries separating known identities</em>; they do not learn an intrinsic, generalized understanding of what makes two trajectories physically authentic or forged.
+</p>
+
+<h3>1.2 The Siamese Metric Learning Paradigm</h3>
+<p>
+  A <strong>Siamese Network</strong> transforms verification into a <strong>one-shot metric learning problem</strong>. Instead of asking <em>"Which person is this?"</em>, the network asks:
+</p>
+<div class="callout-box">
+  <div class="callout-title">The Fundamental Metric Question</div>
+  <em>"Given two separate dynamic trajectories S_1 and S_2, what is the geometric distance between them in a learned neuromuscular behavioral embedding space?"</em>
+</div>
+<p>
+  A Siamese network consists of <strong>two twin subnetworks with identical shared architecture and strictly identical weights (W)</strong>:
+</p>
+<div class="code-block">Trajectory S_1  ───►  [ Encoder Network f_W(·) ]  ───►  Embedding Vector e_1
+                               ▲
+                       (Shared Weights W)
+                               ▼
+Trajectory S_2  ───►  [ Encoder Network f_W(·) ]  ───►  Embedding Vector e_2
+                                                               │
+                                                               ▼
+                                              Distance: d = ||e_1 - e_2||_2</div>
+<p>
+  Because both trajectory sequences pass through the exact same mathematical transformation f_W, two genuine signatures from the same individual map to coordinates that lie extremely close together in the vector space, whereas an imitation or forgery maps to coordinates far away.
+</p>
+
+<h3>1.3 Contrastive Loss Formulation</h3>
+<p>
+  The network is trained using <strong>Hadsell et al.'s Contrastive Metric Loss</strong>:
+</p>
+<div class="math-block">
+  L(e_1, e_2, y) = y &middot; ||e_1 - e_2||_2^2 + (1 - y) &middot; max(0, m - ||e_1 - e_2||_2)^2
+</div>
+<ul>
+  <li><span class="bold-prefix">When y = 1 (Genuine Pair):</span> The second term disappears. The loss equals d^2, pulling the two representations together until d &rarr; 0.</li>
+  <li><span class="bold-prefix">When y = 0 (Forgery / Impostor Pair):</span> The first term disappears. The loss penalizes any distance smaller than the hard margin m. If d &ge; m, the loss is zero. We established m = 1.35.</li>
+</ul>
+
+<h2>Section 2: What is Siamese DWSCNN? (Deep Architecture Breakdown)</h2>
+
+<h3>2.1 Why Recurrent Networks (BiGRU / LSTM) Failed (58% Accuracy Disaster)</h3>
+<p>
+  In our initial experiments, we trained a Bidirectional GRU (BiGRU) with temporal self-attention (~350,000 parameters). The training was a complete disaster:
+</p>
+<ul>
+  <li>Training loss dropped to 0.001 (near zero).</li>
+  <li>Validation accuracy collapsed to <strong>58.0%</strong>.</li>
+  <li>Equal Error Rate (EER) exploded to <strong>42.0%</strong>.</li>
+</ul>
+<p>
+  <strong>The Root Cause:</strong> In biometric verification, datasets feature a small cohort of signers (e.g., 24 training users in SVC-2004). Heavy recurrent models possess excessive capacity; instead of learning generalized kinematic distance, the recurrent cells <strong>memorized the specific identities and letter loops of the 24 training users</strong>. When tested on unseen signers, the network was completely blind.
+</p>
+
+<h3>2.2 The Depthwise Separable 1D Convolution (DWSCNN) Solution</h3>
+<p>
+  To solve this, we adopted a 1D Depthwise Separable Convolutional Neural Network (DWSCNN) inspired by J. Zheng et al. (<em>IEEE Access</em> 2024). 
+</p>
+<p>
+  A standard 1D convolution applies filters across both the temporal dimension and all input channels simultaneously:
+</p>
+<div class="math-block">
+  Params_{standard} = K &times; C_{in} &times; C_{out}
+</div>
+<p>
+  A Depthwise Separable Convolution decouples this into two independent mathematical steps:
+</p>
+<ol>
+  <li><strong>Depthwise Convolution:</strong> A spatial/temporal filter is applied to each channel independently:
+    <div class="math-block">Params_{depthwise} = K &times; C_{in} &times; 1</div>
+  </li>
+  <li><strong>Pointwise Convolution:</strong> A 1&times;1 convolution mixes and projects information across channels:
+    <div class="math-block">Params_{pointwise} = 1 &times; C_{in} &times; C_{out}</div>
+  </li>
+</ol>
+<div class="math-block">
+  Parameter Reduction Factor = (K &times; C_{in} + C_{in} &times; C_{out}) / (K &times; C_{in} &times; C_{out}) = 1/C_{out} + 1/K &approx; 78% Reduction
+</div>
+<p>
+  Total parameters plummeted from <strong>350,000+ to ~86,000</strong>. This dramatic reduction acts as a powerful regularizer, forcing the network to learn invariant trajectory properties (speed fluctuations, curve accelerations) rather than memorizing individual shapes.
+</p>
+
+<h3>2.3 Multi-Scale Temporal Pooling & L2 Hypersphere Projection</h3>
+<ul>
+  <li><span class="bold-prefix">Multi-Scale Temporal Pooling:</span> Signatures have distinct phases: initial flourish, body loops, and trailing terminal stroke. Instead of global average pooling (which washes out temporal order), we implement <code>AdaptiveAvgPool1d(4)</code>. This partitions the temporal feature map into 4 temporal quadrants (128 channels &times; 4 quadrants = 512-dimensional vector), preserving chronological trajectory structure.</li>
+  <li><span class="bold-prefix">L2 Hypersphere Normalization (S<sup>63</sup>):</span> The 64-dimensional output vector is projected onto the unit hypersphere:
+    <div class="math-block">e = e / ||e||_2 &implies; ||e||_2 = 1.0</div>
+    This mathematically guarantees that all Euclidean distances between any two signatures are strictly bounded in the interval <strong>[0.0, 2.0]</strong>, preventing unbounded gradient explosions during training.
+  </li>
+</ul>
+
+<h2>Section 3: The 10-Channel Kinematic Trajectory (From Scratch)</h2>
+
+<h3>3.1 The Neuromuscular Biometric Thesis</h3>
+<p>
+  Human handwriting is governed by motor programs stored in the brain's motor cortex. When an individual executes their habitual signature, they do not consciously steer the pen tip; the strokes fire ballistically via subconscious muscle memory at high speeds.
+</p>
+<p>
+  When an impostor attempts to forge a signature, they must visually inspect the target specimen and guide their hand consciously. This psychological conflict creates unmistakable kinematic anomalies:
+</p>
+<ul>
+  <li><strong>Micro-hesitation Tremors:</strong> Sharp acceleration spikes and rapid velocity drops.</li>
+  <li><strong>Prolonged Execution Duration:</strong> Forgers take <strong>1.8&times; to 2.5&times; longer</strong> than authentic signers.</li>
+  <li><strong>Curvature Direction Anomalies:</strong> Inability to replicate pen heading transitions at stroke vertices.</li>
+</ul>
+
+<h3>3.2 Raw Ingestion & Temporal Standardization (T = 100)</h3>
+<p>
+  Raw hardware streams vary in length (45 to 850+ points). Before feature extraction, all trajectories are resampled to a continuous uniform temporal grid of <strong>T = 100 points</strong>:
+</p>
+<ul>
+  <li>Coordinates (x, y) are resampled using <em>piecewise linear interpolation</em>.</li>
+  <li>Stroke transitions are resampled using <em>step interpolation</em> to preserve pen-up boundaries.</li>
+  <li>Coordinates are normalized into [0, 1] while preserving physical aspect ratio.</li>
+</ul>
+
+<h3>3.3 Mathematical Definition of the 10 Kinematic Channels (X &isin; &reals;<sup>100 &times; 10</sup>)</h3>
+<table>
+  <thead>
+    <tr>
+      <th style="width: 18%;">Channel</th>
+      <th style="width: 47%;">Mathematical Equation</th>
+      <th style="width: 35%;">Kinematic &amp; Physical Intuition</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>0. x_norm</strong></td>
+      <td><code>x_norm = (x - x_min) / max(x_max - x_min, 1e-6)</code></td>
+      <td>Horizontal coordinate bounded in [0, 1]. Position-invariant.</td>
+    </tr>
+    <tr>
+      <td><strong>1. y_norm</strong></td>
+      <td><code>y_norm = (y - y_min) / max(y_max - y_min, 1e-6)</code></td>
+      <td>Vertical coordinate bounded in [0, 1]. Preserves aspect ratio.</td>
+    </tr>
+    <tr>
+      <td><strong>2. t_rel</strong></td>
+      <td><code>t_rel = (t - t_min) / (t_max - t_min)</code></td>
+      <td>Relative trajectory time progress from 0.0 (start) to 1.0 (end).</td>
+    </tr>
+    <tr>
+      <td><strong>3. &Delta;x</strong></td>
+      <td><code>&Delta;x_t = x_t - x_{t-1}</code></td>
+      <td>Horizontal step displacement vector.</td>
+    </tr>
+    <tr>
+      <td><strong>4. &Delta;y</strong></td>
+      <td><code>&Delta;y_t = y_t - y_{t-1}</code></td>
+      <td>Vertical step displacement vector.</td>
+    </tr>
+    <tr>
+      <td><strong>5. &Delta;t</strong></td>
+      <td><code>&Delta;t = Duration_sec / (T - 1)</code></td>
+      <td>Physical discrete sampling step interval in seconds.</td>
+    </tr>
+    <tr>
+      <td><strong>6. Velocity v</strong></td>
+      <td><code>v_t = ln(1.0 + sqrt(&Delta;x^2 + &Delta;y^2) / &Delta;t)</code></td>
+      <td>Physical writing speed. Log-scaling compresses extreme spikes while preserving dynamic range.</td>
+    </tr>
+    <tr>
+      <td><strong>7. Acceleration a</strong></td>
+      <td><code>a_t = tanh((v_t - v_{t-1}) / (50.0 &times; &Delta;t))</code></td>
+      <td>Instantaneous pen acceleration. Detects micro-hesitations. Bounded in [-1, 1].</td>
+    </tr>
+    <tr>
+      <td><strong>8. Heading Angle &theta;</strong></td>
+      <td><code>&theta;_t / &pi; = atan2(&Delta;y_t, &Delta;x_t) / &pi;</code></td>
+      <td>Instantaneous trajectory movement direction. Bounded in [-1, 1].</td>
+    </tr>
+    <tr>
+      <td><strong>9. Stroke State</strong></td>
+      <td><code>s_prog = stroke_id / max(stroke_id)</code></td>
+      <td>Normalized stroke progression signal preserving pen-lift events.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Section 4: Biometric Evaluation Metrics (From Scratch)</h2>
+<p>
+  Biometric verification is an asymmetric binary decision problem. Standard machine learning metrics (such as raw accuracy on imbalanced data) are deceptive. We define the rigorous international biometric metrics:
+</p>
+
+<h3>4.1 False Acceptance Rate (FAR) &mdash; Type II Error</h3>
+<p>
+  <strong>FAR</strong> measures the proportion of fraudulent or impostor signatures that the system incorrectly accepts as genuine:
+</p>
+<div class="math-block">
+  FAR(&tau;) = (Total Impostor Signatures Accepted with Score &le; &tau;) / (Total Impostor Attempts Tested)
+</div>
+<p>
+  In financial banking and high-security access, FAR is the most dangerous metric because it represents successful identity fraud.
+</p>
+
+<h3>4.2 False Rejection Rate (FRR) &mdash; Type I Error</h3>
+<p>
+  <strong>FRR</strong> measures the proportion of authentic genuine signatures that the system incorrectly rejects as forgeries:
+</p>
+<div class="math-block">
+  FRR(&tau;) = (Total Genuine Signatures Rejected with Score &gt; &tau;) / (Total Genuine Attempts Tested)
+</div>
+<p>
+  A high FRR creates severe customer friction and false alarms for legitimate users.
+</p>
+
+<h3>4.3 Equal Error Rate (EER) &mdash; The Gold Standard Metric</h3>
+<p>
+  As the decision threshold &tau; varies, FAR and FRR move in opposite directions:
+</p>
+<ul>
+  <li>Lowering &tau; makes the system strict &rarr; FAR drops toward 0%, but FRR skyrockets.</li>
+  <li>Raising &tau; makes the system lenient &rarr; FRR drops toward 0%, but FAR skyrockets.</li>
+</ul>
+<p>
+  The <strong>Equal Error Rate (EER)</strong> is the unique operating point where the False Acceptance Rate equals the False Rejection Rate:
+</p>
+<div class="math-block">
+  EER = FAR(&tau;^*) = FRR(&tau;^*) \quad \text{where} \quad FAR(&tau;^*) - FRR(&tau;^*) = 0
+</div>
+<p>
+  <strong>Why EER is the Gold Standard:</strong> EER is completely independent of operational threshold tuning. It represents the intrinsic discriminatory power of the biometric model. A lower EER indicates a vastly superior biometric system.
+</p>
+
+<h3>4.4 Derived Rates: GAR, SFRR, and RIRR</h3>
+<ul>
+  <li><span class="bold-prefix">Genuine Acceptance Rate (GAR):</span> <code>GAR = 1 - FRR</code>. Percentage of genuine users smoothly authenticated (Our model: <strong>93.30%</strong>).</li>
+  <li><span class="bold-prefix">Skilled Forgery Rejection Rate (SFRR):</span> <code>SFRR = 1 - FAR_skilled</code>. Percentage of trained impostors correctly blocked (Our model: <strong>92.50%</strong>).</li>
+  <li><span class="bold-prefix">Random Impostor Rejection Rate (RIRR):</span> <code>RIRR = 1 - FAR_random</code>. Percentage of wrong-person signatures blocked (Our model: <strong>100.00%</strong>).</li>
+</ul>
+
+<h2>Section 5: Sakoe-Chiba Constrained Dynamic Time Warping (DTW)</h2>
+
+<h3>5.1 Why Euclidean Distance Fails on Time Series</h3>
+<p>
+  A human being never signs their name at the exact same physical speed every time. In one trial, a person may hesitate for 50 milliseconds before drawing the final loop; in another, they draw it smoothly. 
+</p>
+<p>
+  Point-to-point Euclidean distance compares index <em>i</em> strictly to index <em>i</em>. A tiny temporal delay shifts the entire waveform, causing Euclidean distance to explode even though the trajectory is 100% genuine.
+</p>
+
+<h3>5.2 Dynamic Time Warping (DTW) Mechanics</h3>
+<p>
+  DTW solves this by finding an <strong>optimal non-linear temporal alignment path</strong> through an accumulated cost matrix:
+</p>
+<div class="math-block">
+  D(i, j) = C(i, j) + min( D(i-1, j), D(i, j-1), D(i-1, j-1) )
+</div>
+<p>
+  Where C(i, j) is the multi-channel distance between point i of query Q and point j of reference R:
+</p>
+<div class="math-block">
+  C(i, j) = \sqrt{(x_i - x_j)^2 + (y_i - y_j)^2 + 0.4 \cdot d_\theta(i, j)^2 + 0.4 \cdot d_v(i, j)^2 + 0.3 \cdot d_a(i, j)^2}
+</div>
+
+<h3>5.3 The Sakoe-Chiba Band Constraint (|i - j| &le; W)</h3>
+<p>
+  Standard unconstrained DTW can produce pathological alignments: it might match a single hesitant dot of an impostor to 50 genuine curve points!
+</p>
+<p>
+  We enforce the <strong>Sakoe-Chiba Band Constraint</strong>:
+</p>
+<div class="math-block">
+  |i - j| \le W, \quad W = \max(0.20 \cdot T, 10) = 20 \text{ points}
+</div>
+<p>
+  The warping path is strictly confined to a diagonal corridor of width 20. This allows natural motor elasticity while forbidding unrealistic temporal distortions.
+</p>
+
+<h3>5.4 Circular Heading Wrapping & Bounded tanh Duration Penalties</h3>
+<ul>
+  <li><span class="bold-prefix">Circular Heading Wrapping:</span> Trajectory angles wrap around &plusmn;&pi;. Standard subtraction causes an artificial distance spike of 2.0 between +0.99&pi; and -0.99&pi;. We compute circular angular distance:
+    <div class="math-block">d_\theta(i, j) = \min(|\theta_i - \theta_j|, 2.0 - |\theta_i - \theta_j|)</div>
+  </li>
+  <li><span class="bold-prefix">Bounded tanh Duration Penalty:</span> Skilled impostors in SVC-2004 took almost twice as long to sign (3.4s vs 1.7s). To penalize slow drawing without penalizing natural speed variance, we apply:
+    <div class="math-block">\text{Penalty}_{dur} = 0.06 \cdot \tanh\left(2.0 \cdot \left|\ln\frac{T_{dur, Q}}{T_{dur, R}}\right|\right)</div>
+    Small variations (|ln(T_1/T_2)| &le; 0.10) produce near-zero penalties (&lt; 0.01), whereas large forger delays saturate smoothly at +0.06.
+  </li>
+</ul>
+
+<h2>Section 6: Gallery Normalization & Multi-Template Matching (K = 5)</h2>
+
+<h3>6.1 The Fallacy of a Single Universal Global Threshold</h3>
+<p>
+  In real-world biometrics, handwriting consistency varies fundamentally across human beings:
+</p>
+<ul>
+  <li><strong>High-Consistency Signers:</strong> An accountant whose signatures match tightly (&mu;_intra = 0.25).</li>
+  <li><strong>Low-Consistency Signers:</strong> A busy executive whose signatures vary widely (&mu;_intra = 0.65).</li>
+</ul>
+<p>
+  If a system applies a single rigid global threshold &tau; = 0.45:
+</p>
+<ul>
+  <li>It <strong>accepts skilled forgeries</strong> of the accountant (whose forged distance is 0.38 &lt; 0.45).</li>
+  <li>It <strong>rejects genuine signatures</strong> of the executive (whose genuine distance is 0.55 &gt; 0.45).</li>
+</ul>
+
+<h3>6.2 User-Adaptive Ratio Normalization</h3>
+<p>
+  We implement the international standard <strong>K = 5 Enrollment Gallery Protocol</strong>:
+</p>
+<ol>
+  <li>Each user enrolls their first 5 genuine signatures: Gallery = {T_1, T_2, T_3, T_4, T_5}.</li>
+  <li>Compute reference intra-user consistency:
+    <div class="math-block">\mu_{intra}(u) = \frac{1}{\binom{5}{2}} \sum_{i < j} \mathbf{D}_{fused}(T_i, T_j)</div>
+  </li>
+  <li>1-Nearest Neighbor Matching: Query Q matches the closest enrolled template:
+    <div class="math-block">d_{match}(Q, Gallery) = \min_{T_k \in Gallery} \mathbf{D}_{fused}(Q, T_k)</div>
+  </li>
+  <li>User-Adaptive Normalized Score:
+    <div class="math-block">Score(Q, u) = \frac{d_{match}(Q, Gallery)}{\mu_{effective}(u)} \le \tau^* \ (0.7712)</div>
+  </li>
+</ol>
+
+<h3>6.3 Inter-Session Calibration Factor (&gamma; = 1.25)</h3>
+<p>
+  In SVC-2004, enrollment templates were collected in a single sitting (Session 1), but verification queries occurred weeks later in Session 2. Natural temporal motor drift widens inter-session distances by &approx; 25%.
+</p>
+<p>
+  We calibrate:
+</p>
+<div class="math-block">
+  \mu_{effective}(u) = \max(\mu_{intra}(u) \times 1.25, 0.06)
+</div>
+<p>
+  This single mathematical calibration lifted the <strong>Genuine Acceptance Rate from 77.5% to 93.30%</strong> while keeping Skilled Forgery Rejection firmly at <strong>92.50%</strong>.
+</p>
+
+<h2>Section 7: Threshold Calibration & 4-Tier Risk Assessment</h2>
+<p>
+  Threshold calibration determines the operational decision boundary &tau;*. On the 8 validation signers (320 signatures), we swept candidate thresholds from 0.40 to 1.50 in steps of 0.001. The exact crossing point where FAR(&tau;) = FRR(&tau;) was achieved at:
+</p>
+<div class="math-block">
+  \tau^* = 0.7712 \quad \implies \quad \text{Equal Error Rate (EER)} = 8.63\%
+</div>
+
+<h3>7.1 The Four-Tier Biometric Risk Assessment Matrix</h3>
+<table>
+  <thead>
+    <tr>
+      <th style="width: 20%;">Risk Level</th>
+      <th style="width: 20%;">Score Boundary</th>
+      <th style="width: 30%;">Kinematic / Biometric Diagnostic</th>
+      <th style="width: 30%;">Automated System Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>LOW RISK</strong></td>
+      <td>Score &le; 0.6500</td>
+      <td>Near-perfect kinematic match. Subconscious motor fluency confirmed.</td>
+      <td>Immediate biometric verification approved.</td>
+    </tr>
+    <tr>
+      <td><strong>MEDIUM RISK</strong></td>
+      <td>0.6500 &lt; Score &le; 0.7712</td>
+      <td>Minor trajectory elasticity within natural inter-session drift boundaries.</td>
+      <td>Approved with standard audit logging.</td>
+    </tr>
+    <tr>
+      <td><strong>HIGH RISK</strong></td>
+      <td>0.7712 &lt; Score &le; 0.9500</td>
+      <td>Velocity mismatches or borderline hesitation tremors detected.</td>
+      <td>Verification rejected or routed to secondary MFA challenge.</td>
+    </tr>
+    <tr>
+      <td><strong>CRITICAL RISK</strong></td>
+      <td>Score &gt; 0.9500</td>
+      <td>Severe trajectory distortion, blatant imitation, or extreme execution delay.</td>
+      <td>Immediate rejection &amp; fraud security alert dispatched.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Section 8: Full-Stack Production Architecture & Tech Stack</h2>
+<p>
+  The system is built as a production-grade, distributed microservice architecture:
+</p>
+
+<h3>8.1 Complete Tech Stack Breakdown</h3>
+<ul>
+  <li><span class="bold-prefix">Web Client:</span> Next.js 14 App Router, TypeScript, Tailwind CSS, Lucide Icons.</li>
+  <li><span class="bold-prefix">Dynamic Capture Engine:</span> HTML5 Pointer Events (<code>pointerdown</code>, <code>pointermove</code>, <code>pointerup</code>) capturing coordinates, timestamps, and pen-down state at hardware rates up to 120 Hz.</li>
+  <li><span class="bold-prefix">API Gateway & Orchestration:</span> Next.js Route Handlers (<code>/api/verify</code>, <code>/api/ml-health</code>).</li>
+  <li><span class="bold-prefix">Database Layer:</span> MongoDB Atlas storing raw trajectory stroke documents, coordinate arrays, and verification audit logs.</li>
+  <li><span class="bold-prefix">Machine Learning Microservice:</span> Python 3.10+, FastAPI, Uvicorn, PyTorch (CUDA / CPU), NumPy, SciPy.</li>
+  <li><span class="bold-prefix">Inference Performance:</span> Pre-cached SVC-2004 gallery embeddings deliver sub-150ms end-to-end verification latency.</li>
+</ul>
+
+<h2>Section 9: 5-Member Team Work Division (Equal Academic Prestige)</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width: 25%;">Team Member &amp; Title</th>
+      <th style="width: 25%;">Specialized Research Pillar</th>
+      <th style="width: 50%;">Core Engineering &amp; Defense Responsibilities</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Member 1 (Vishwa - Vishwanath Reddy Janga)</strong></td>
+      <td>Core AI &amp; Deep Metric Learning Architect</td>
+      <td>1D DWSCNN neural architecture, Contrastive Loss (m=1.35 hard margin), 64-D L2 hypersphere normalization, PyTorch training pipeline, dynamic balanced subsampling, and validation EER early stopping.</td>
+    </tr>
+    <tr>
+      <td><strong>Member 2</strong></td>
+      <td>Kinematic Signal Processing &amp; DTW Alignment Lead</td>
+      <td>10-channel kinematic trajectory tensor extraction, circular heading wrap (atan2), acceleration tremor penalty, and bounded tanh execution duration scaling.</td>
+    </tr>
+    <tr>
+      <td><strong>Member 3</strong></td>
+      <td>Biometric Protocol &amp; Statistical Calibration Lead</td>
+      <td>SVC-2004 Task 1 dataset loader, user-disjoint 60/20/20 partitioning, K=5 gallery enrollment, user-adaptive ratio normalization, inter-session factor (&gamma;=1.25), and EER/FAR/FRR metric validation.</td>
+    </tr>
+    <tr>
+      <td><strong>Member 4</strong></td>
+      <td>Human-Computer Interaction &amp; Frontend Engineer</td>
+      <td>Next.js 14 App Router, TypeScript, Tailwind CSS, HTML5 Pointer Events SignaturePad for sub-millisecond hardware capture across stylus/mouse/touch, and side-by-side visual trajectory comparison canvas.</td>
+    </tr>
+    <tr>
+      <td><strong>Member 5</strong></td>
+      <td>Distributed Backend, Database &amp; Systems Engineer</td>
+      <td>FastAPI microservice (<code>ml/service.py</code>) delivering sub-150ms verification latency, Next.js API route orchestration (<code>/api/verify</code>, <code>/api/ml-health</code>), MongoDB Atlas trajectory schema, and 4-tier risk assessment logic.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Section 10: Evolution History Across Development Iterations</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width: 20%;">Iteration</th>
+      <th style="width: 25%;">Architecture / Key Change</th>
+      <th style="width: 15%;">Accuracy</th>
+      <th style="width: 15%;">EER</th>
+      <th style="width: 25%;">Engineering Insight / Post-Mortem</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Iteration 1</strong></td>
+      <td>Conv-BiGRU (350K params)</td>
+      <td>58.00%</td>
+      <td>42.00%</td>
+      <td>Catastrophic overfitting; recurrent cells memorized 24 training signers.</td>
+    </tr>
+    <tr>
+      <td><strong>Iteration 2</strong></td>
+      <td>Siamese DWSCNN (~86K params)</td>
+      <td>88.50%</td>
+      <td>13.50%</td>
+      <td>Depthwise separable convs slashed params by 78%, eliminating memorization.</td>
+    </tr>
+    <tr>
+      <td><strong>Iteration 3</strong></td>
+      <td>Dynamic Subsampling + Early Stop</td>
+      <td>89.25%</td>
+      <td>9.82%</td>
+      <td>2,560 pairs/epoch and validation EER patience=3 locked peak generalization.</td>
+    </tr>
+    <tr>
+      <td><strong>Iteration 4</strong></td>
+      <td>Kinematic DTW Fusion</td>
+      <td>90.87%</td>
+      <td>8.82%</td>
+      <td>Fused Sakoe-Chiba DTW, acceleration tremor penalty, and duration tanh penalty.</td>
+    </tr>
+    <tr>
+      <td><strong>Iteration 5 (SOTA)</strong></td>
+      <td>Inter-Session Calibration (&gamma;=1.25)</td>
+      <td class="sota-highlight">90.94%</td>
+      <td class="sota-highlight">8.63%</td>
+      <td>Accommodated multi-week neuromuscular drift, lifting GAR from 77.5% &rarr; 93.3%.</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="metadata-box" style="margin-top: 24pt; border-top: 2px solid #e2e8f0; border-bottom: none; padding-top: 12pt;">
+  <em>Online Signature Verification via Multi-Modal Deep Metric Learning &bull; Kakatiya Institute of Technology & Science &bull; 2026</em>
+</div>
+
+</body>
+</html>

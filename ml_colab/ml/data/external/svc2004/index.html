@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoodMate</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>MoodMate 🧠</h1>
+    <p class="subtitle">Discover your mood and get uplifted instantly!</p>
+
+    <!-- QUIZ SECTION -->
+    <div id="quizSection">
+      <p>How are you feeling today?</p>
+      <select id="moodSelect">
+        <option value="">Select Mood</option>
+        <option value="happy">Happy 😊</option>
+        <option value="tired">Tired 😴</option>
+        <option value="stressed">Stressed 😰</option>
+        <option value="sad">Sad 😢</option>
+      </select>
+      <button onclick="startMoodMate()">Show My MoodMate</button>
+    </div>
+
+    <!-- CAROUSEL SECTION -->
+    <div id="carouselSection" class="hidden">
+      <div class="carousel">
+        <button onclick="prevSlide()">←</button>
+        <div id="carouselContent">
+          <!-- Image and quote will appear here -->
+        </div>
+        <button onclick="nextSlide()">→</button>
+      </div>
+    </div>
+
+    <!-- API SECTION -->
+    <div id="apiQuote" class="hidden">
+      <h3>✨ Real-Time Uplift:</h3>
+      <p id="quoteText">Loading quote...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
