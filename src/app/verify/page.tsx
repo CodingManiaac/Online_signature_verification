@@ -53,6 +53,7 @@ export default function VerifyPage() {
     checkpointLoaded?: boolean;
     checkpointName?: string;
     enrolledUsersCount?: number;
+    serviceUrl?: string;
     error?: string;
   } | null>(null);
   const [isCheckingHealth, setIsCheckingHealth] = useState<boolean>(false);
@@ -189,17 +190,17 @@ export default function VerifyPage() {
                 ) : (
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-50 px-2.5 py-0.5 text-xs font-medium text-rose-700 border border-rose-200">
                     <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
-                    Offline (Local FastAPI Not Running)
+                    Offline ({mlHealth?.error || 'ML Service Unreachable'})
                   </span>
                 )}
               </div>
               <p className="text-xs text-slate-500">
                 {mlHealth?.online ? (
                   <>
-                    DWSCNN Siamese Backbone • {mlHealth.enrolledUsersCount || 40} Benchmark Users Loaded • Sakoe-Chiba DTW Fusion
+                    DWSCNN Siamese Backbone • {mlHealth.enrolledUsersCount ?? 0} Pre-cached Users • Sakoe-Chiba DTW Fusion
                   </>
                 ) : (
-                  <>Start service via <code className="font-mono text-slate-700 bg-slate-100 px-1 py-0.5 rounded">python ml/service.py</code> on port 8000</>
+                  <>Target ML URL: <code className="font-mono text-slate-700 bg-slate-100 px-1 py-0.5 rounded">{mlHealth?.serviceUrl || 'http://127.0.0.1:8000'}</code></>
                 )}
               </p>
             </div>
@@ -220,16 +221,16 @@ export default function VerifyPage() {
           <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-amber-900 flex items-start gap-3">
             <AlertTriangle className="h-5 w-5 text-amber-600 mt-0.5 flex-shrink-0" />
             <div className="space-y-1">
-              <p className="font-semibold text-amber-950">FastAPI ML Verification Engine is not running locally</p>
+              <p className="font-semibold text-amber-950">FastAPI ML Verification Engine is unreachable</p>
               <p className="text-xs text-amber-800 leading-relaxed">
-                To execute live verification against the trained model, open your terminal and run:
+                Checking <code className="font-mono">{mlHealth.serviceUrl || 'http://127.0.0.1:8000'}</code> failed ({mlHealth.error || 'Connection error'}). If running on Render Free tier, wake the Render service by visiting its <code className="font-mono">/health</code> endpoint, or verify <code className="font-mono">ML_SERVICE_URL</code> in Vercel Environment Variables. For local dev, run:
               </p>
               <div className="mt-2 flex items-center gap-2 font-mono text-xs bg-white/80 border border-amber-300 rounded-md px-3 py-1.5 text-slate-800">
                 <Terminal className="h-3.5 w-3.5 text-slate-500" />
                 <span>python ml/service.py</span>
               </div>
               <p className="text-[11px] text-amber-700 pt-1">
-                Once the service starts on <code className="font-mono">http://127.0.0.1:8000</code>, click <strong>Check Connection</strong> above to activate live inference.
+                Once the ML service is awake and reachable, click <strong>Check Connection</strong> above to activate live inference.
               </p>
             </div>
           </div>

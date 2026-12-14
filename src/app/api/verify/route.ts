@@ -3,7 +3,7 @@ import { getSignaturesCollection } from '@/lib/mongodb';
 import { RawSignature } from '@/types/signature';
 import { VerificationRequest, VerificationResponse } from '@/types/verification';
 
-const ML_SERVICE_URL = process.env.ML_SERVICE_URL || 'http://127.0.0.1:8000';
+const ML_SERVICE_URL = (process.env.ML_SERVICE_URL || 'http://127.0.0.1:8000').replace(/\/+$/, '');
 
 /**
  * POST /api/verify
@@ -72,7 +72,7 @@ export async function POST(request: NextRequest) {
     };
 
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 10000); // 10s timeout
+    const timeoutId = setTimeout(() => controller.abort(), 30000); // 30s timeout (accommodates Render cold starts)
 
     let mlResponse: Response;
     try {
