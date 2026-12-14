@@ -94,7 +94,10 @@ def load_checkpoint(
     if not filepath.exists():
         raise FileNotFoundError(f"Checkpoint file not found: {filepath}")
 
-    checkpoint = torch.load(filepath, map_location=device)
+    try:
+        checkpoint = torch.load(filepath, map_location=device, weights_only=False)
+    except TypeError:
+        checkpoint = torch.load(filepath, map_location=device)
     meta = checkpoint.get("metadata", {})
 
     feat_dim = meta.get("feature_dim", 10)

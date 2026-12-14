@@ -90,6 +90,8 @@ class MLState:
     model: Optional[torch.nn.Module] = None
     device: str = 'cpu'
     checkpoint_loaded: bool = False
+    checkpoint_exists: bool = False
+    checkpoint_error: Optional[str] = None
     checkpoint_name: str = "siamese_svc2004_sota_best.pt"
     operational_threshold: float = 0.7712
     cached_galleries: Dict[str, UserEnrollmentGallery] = {}
@@ -177,13 +179,18 @@ def initialize_model_and_galleries():
             ckpt_path = fallback_path
 
     if ckpt_path.exists():
+        state.checkpoint_exists = True
         try:
             state.model, meta = load_checkpoint(ckpt_path, device=state.device)
             state.checkpoint_loaded = True
+            state.checkpoint_error = None
             logger.info(f"Loaded trained Siamese model from: {ckpt_path.name}")
         except Exception as e:
+            state.checkpoint_error = str(e)
             logger.warning(f"Could not load checkpoint ({e}). Using initialized architecture.")
     else:
+        state.checkpoint_exists = False
+        state.checkpoint_error = f"Checkpoint file not found at {ckpt_path}"
         logger.warning(
             f"Checkpoint '{state.checkpoint_name}' not found at {CHECKPOINT_DIR}. "
             "Model running with initialized weights. Download checkpoint from Colab Step 4 to enable peak weights."
@@ -194,7 +201,7 @@ def initialize_model_and_galleries():
     # 3. Pre-load SVC-2004 Task 1 Benchmark Reference Galleries (U1 - U40)
     try:
         loader = SVC2004DataLoader()
-        records = loader.load_all()
+        records = loader.load_dataset()
         if records:
             user_to_gen: Dict[str, List[Dict[str, Any]]] = {}
             for r in records:
@@ -233,6 +240,8 @@ def health_check():
         "service": "Online Signature Verification ML Service",
         "device": state.device,
         "checkpointLoaded": state.checkpoint_loaded,
+        "checkpointExists": state.checkpoint_exists,
+        "checkpointError": state.checkpoint_error,
         "checkpointName": state.checkpoint_name,
         "operationalThreshold": state.operational_threshold,
         "enrolledUsersCount": len(state.cached_galleries),
